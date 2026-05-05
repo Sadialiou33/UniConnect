@@ -1,0 +1,19 @@
+{
+  "name": "UniConnect — Nongo Conakry",
+  "short_name": "UniConnect",
+  "description": "Plateforme étudiante hors ligne — Université Nongo Conakry",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0f14",
+  "theme_color": "#4f8ef7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%234f8ef7'/><text y='130' x='30' font-size='120'>🎓</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "fr"
+}
